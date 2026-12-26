@@ -9,7 +9,16 @@ Two agent skills for better prompts. They are plain Markdown, so any coding agen
 
 ## Install
 
-### Claude Code
+### With pip (recommended)
+
+```bash
+pip install prompt-skills
+prompt-skills install
+```
+
+This copies both skills into `~/.claude/skills/`. To use another skills folder, run `prompt-skills install --dir <folder>`. To replace skills you already have, add `--force`. Run `prompt-skills list` to see the bundled skills.
+
+### Claude Code, by copying the folders
 
 Copy the skill folders into your skills directory:
 

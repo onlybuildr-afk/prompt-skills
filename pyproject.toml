@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-skills"
+version = "0.1.0"
+description = "Install two agent skills, prompt-optimiser and prompt-debate, into Claude Code or any skills folder."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "onlybuildr-afk" }]
+keywords = ["claude", "claude-code", "agent", "agent-skills", "prompt", "prompt-engineering"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/onlybuildr-afk/prompt-skills"
+Source = "https://github.com/onlybuildr-afk/prompt-skills"
+
+[project.scripts]
+prompt-skills = "prompt_skills.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+prompt_skills = ["skills/*/SKILL.md"]
