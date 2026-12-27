@@ -9,14 +9,16 @@ Two agent skills for better prompts. They are plain Markdown, so any coding agen
 
 ## Install
 
-### With pip (recommended)
+### With pip, straight from GitHub (works now)
 
 ```bash
-pip install prompt-skills
+pip install git+https://github.com/onlybuildr-afk/prompt-skills.git
 prompt-skills install
 ```
 
 This copies both skills into `~/.claude/skills/`. To use another skills folder, run `prompt-skills install --dir <folder>`. To replace skills you already have, add `--force`. Run `prompt-skills list` to see the bundled skills.
+
+Once the package is on PyPI, `pip install prompt-skills` will work the same way.
 
 ### Claude Code, by copying the folders
 
